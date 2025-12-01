@@ -1,0 +1,22 @@
+database/booking.model.ts(55,12): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/booking.model.ts(59,12): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/booking.model.ts(65,14): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/booking.model.ts(68,12): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/booking.model.ts(71,10): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/event.model.ts(138,14): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/event.model.ts(143,12): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/event.model.ts(147,12): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/event.model.ts(155,12): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/event.model.ts(162,14): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+database/event.model.ts(167,10): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
